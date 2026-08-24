@@ -1,0 +1,17 @@
+commit ac43ef382e7aab1164871f0a874b4617610b97c6 (HEAD -> main, origin/main)
+Author: Moaz Elbadawy <moazb1641@gmail.com>
+Date:   Tue Aug 25 02:38:53 2026 +0300
+
+    Task3: Data Fairness & Version Control, saved files: fairness_reflection.docx
+
+commit 8e9131ec0d4016f5af0943230f5fe5da9a23efcb
+Author: Moaz Elbadawy <moazb1641@gmail.com>
+Date:   Tue Aug 25 01:44:42 2026 +0300
+
+    Task2: Data Integrity, saved files: task2_cleaned_data.csv, integrity_report.docx
+
+commit ce281e40a9ce02acddc479283ab1c16bcf87c35f
+Author: Moaz Elbadawy <moazb1641@gmail.com>
+Date:   Mon Aug 24 23:41:37 2026 +0300
+
+    Task1: Data Gathering & Combination, saved files: task1_sql_answers.txt, task1_combined_data.csv
